@@ -1,0 +1,155 @@
+.accessibility-screen {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.accessibility-section {
+    background-color: var(--card-bg);
+    border-radius: var(--border-radius-lg);
+    padding: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.section-title {
+    margin: 0 0 16px 0;
+    font-size: var(--font-size-h3);
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.step-selection {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.labels {
+    display: flex;
+    justify-content: space-between;
+}
+
+.label {
+    font-size: var(--font-size-base);
+    color: var(--text-secondary);
+    width: 60px;
+    text-align: center;
+    transition: color 0.2s, font-weight 0.2s;
+}
+
+.label.active {
+    color: var(--text-primary);
+    font-weight: 600;
+}
+
+.slider-container {
+    position: relative;
+    padding: 10px 0;
+    height: 30px;
+}
+
+.line {
+    position: absolute;
+    top: 50%;
+    left: 30px;
+    right: 30px;
+    height: 2px;
+    background-color: var(--text-secondary);
+    opacity: 0.3;
+    transform: translateY(-50%);
+}
+
+.circles {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 20px;
+    align-items: center;
+}
+
+.circle {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: var(--white);
+    border: 2px solid var(--text-secondary);
+    opacity: 0.6;
+    transition: all 0.2s;
+    z-index: 1;
+}
+
+.circle.selected {
+    background-color: var(--text-primary);
+    border-color: var(--text-primary);
+    opacity: 1;
+    transform: scale(1.2);
+}
+
+.toggle-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.settings-label h3 {
+    margin: 0;
+    font-size: var(--font-size-h3);
+    font-weight: 600;
+}
+
+.settings-label p {
+    margin: 4px 0 0 0;
+    font-size: calc(var(--font-size-base) - 1px);
+    color: var(--text-secondary);
+}
+
+/* Custom Toggle Switch (Shared with AppSettings, could be componentized later) */
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 48px;
+    height: 24px;
+    flex-shrink: 0;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #ccc;
+    transition: .4s;
+    border-radius: 24px;
+}
+
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 18px;
+    width: 18px;
+    left: 4px;
+    bottom: 3px;
+    background-color: white;
+    transition: .4s;
+    border-radius: 50%;
+}
+
+input:checked+.slider {
+    background-color: #4CAF50;
+}
+
+input:checked+.slider:before {
+    transform: translateX(22px);
+}

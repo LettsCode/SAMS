@@ -1,0 +1,73 @@
+.project-progress-modal {
+    width: 90%;
+    max-width: 400px;
+    background-color: var(--mobile-bg);
+    border-radius: var(--border-radius-lg);
+    padding: 40px 24px 30px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    position: relative;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+    border: var(--border-width) solid var(--border-color);
+}
+
+.modal-header {
+    text-align: center;
+}
+
+.modal-title {
+    margin: 0;
+    font-size: var(--font-size-h2);
+    font-weight: 800;
+    color: var(--text-primary);
+    text-transform: lowercase;
+}
+
+.modal-subtitle {
+    margin: 4px 0 0 0;
+    font-size: var(--font-size-base);
+    color: var(--text-secondary);
+    font-weight: 500;
+}
+
+.modal-close-btn {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: transparent;
+    border: none;
+    color: var(--text-secondary);
+    cursor: pointer;
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.project-insights-chart-modal {
+    background-color: var(--card-bg);
+    border-radius: var(--border-radius-md);
+    border: var(--border-width) solid var(--border-color);
+    padding: 20px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.project-insights-chart-modal h3 {
+    margin: 0 0 15px 0;
+    font-size: var(--font-size-h3);
+    font-weight: 700;
+    color: var(--text-primary);
+    text-align: center;
+}
+
+.chart-container {
+    width: 100%;
+}
+
+.scatter-chart {
+    width: 100%;
+    height: auto;
+    display: block;
+}

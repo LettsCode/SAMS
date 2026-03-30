@@ -1,0 +1,115 @@
+.profile-screen {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.account-card {
+    background-color: var(--card-bg);
+    border: var(--border-width) solid var(--border-color);
+    border-radius: var(--border-radius-lg);
+    padding: 12px 20px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.profile-pic-placeholder {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #ffffff;
+    flex-shrink: 0;
+}
+
+.account-info h2 {
+    margin: 0;
+    font-size: var(--font-size-h2);
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.sign-in-btn {
+    margin-left: auto;
+    background-color: #ffffff;
+    color: #000000;
+    padding: 8px 16px;
+    border-radius: var(--border-radius-sm);
+    font-size: var(--font-size-base);
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    transition: opacity 0.2s;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.sign-in-btn:active {
+    opacity: 0.8;
+}
+
+.settings-menu {
+    background-color: var(--card-bg);
+    border: var(--border-width) solid var(--border-color);
+    border-radius: var(--border-radius-lg);
+    padding: 8px 0;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.menu-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 20px;
+    background: transparent;
+    border: none;
+    width: 100%;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.menu-item:active {
+    background-color: rgba(0, 0, 0, 0.05);
+}
+
+.menu-item-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.menu-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-primary);
+}
+
+.menu-icon svg {
+    stroke-width: var(--border-width);
+}
+
+.menu-item span {
+    font-size: var(--font-size-base);
+    font-weight: 500;
+    color: var(--text-primary);
+}
+
+.menu-arrow {
+    color: #A0A0A0;
+    display: flex;
+    align-items: center;
+}
+
+.menu-arrow svg {
+    stroke-width: var(--border-width);
+}
+
+.menu-divider {
+    height: var(--border-width);
+    background-color: #EAEAEA;
+    margin: 0 20px;
+}

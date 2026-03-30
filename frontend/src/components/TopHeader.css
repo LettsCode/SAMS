@@ -1,0 +1,140 @@
+.top-header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+    display: flex;
+    flex-direction: column;
+}
+
+.status-bar {
+    display: flex;
+    justify-content: space-between;
+    font-size: var(--font-size-small);
+    font-weight: 600;
+    padding: 20px 20px 4px 20px;
+    color: var(--text-primary);
+}
+
+.status-time {
+    margin-left: 4px;
+}
+
+.status-icons {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.status-battery {
+    display: inline-block;
+    transform: rotate(90deg);
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 45px;
+    background-color: var(--card-bg);
+    border-bottom-left-radius: 18px;
+    border-bottom-right-radius: 18px;
+    padding: 0 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.header-left,
+.header-right {
+    width: 40px;
+    display: flex;
+}
+
+.header-right {
+    justify-content: flex-end;
+}
+
+.title-container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    padding: 0 4px;
+}
+
+.header-title {
+    margin: 0;
+    font-size: var(--font-size-h1);
+    font-weight: 700;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+/* Variant styles */
+.variant-boxed .header-title {
+    color: var(--text-secondary);
+    font-size: var(--font-size-base);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.icon-btn {
+    color: var(--text-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+}
+
+.icon-btn svg {
+    stroke-width: var(--border-width);
+}
+
+/* Editable Header Title Styles */
+.header-display-name {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    cursor: pointer;
+    font-size: clamp(14px, 4.2vw, var(--font-size-h2));
+    /* Responsively shrink font */
+    font-weight: 700;
+    color: var(--text-primary);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    width: 100%;
+    max-width: 240px;
+    /* Increased space */
+}
+
+.edit-icon-header {
+    opacity: 0.5;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+}
+
+.header-name-edit {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.header-name-edit input {
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid var(--accent-blue);
+    color: var(--text-primary);
+    font-size: var(--font-size-h2);
+    font-weight: 700;
+    text-align: center;
+    outline: none;
+    width: 180px;
+}

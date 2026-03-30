@@ -1,0 +1,95 @@
+.bottom-nav {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 90px;
+    background-color: var(--card-bg);
+    border-top-left-radius: 24px;
+    border-top-right-radius: 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px 10px 40px;
+    z-index: 100;
+}
+
+.nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    color: var(--text-secondary);
+}
+
+.nav-item.active {
+    color: var(--text-primary);
+}
+
+.nav-icon {
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0.5;
+    transition: opacity 0.2s;
+}
+
+.nav-item.active .nav-icon {
+    opacity: 1;
+}
+
+.nav-label {
+    font-size: var(--font-size-base);
+    font-weight: 700;
+}
+
+.nav-center-action {
+    position: relative;
+    width: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    padding-bottom: 5px;
+    height: 100%;
+    cursor: pointer;
+}
+
+.quick-start-label {
+    white-space: nowrap;
+    color: var(--text-secondary);
+}
+
+.nav-center-action:hover .quick-start-label {
+    color: var(--text-primary);
+}
+
+.record-container {
+    position: absolute;
+    top: -30px;
+    /* Pull it up out of the bar */
+    width: 80px;
+    height: 80px;
+    background-color: var(--white);
+    border-radius: 50%;
+    padding: 6px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.record-btn {
+    width: 100%;
+    height: 100%;
+    background-color: var(--accent-red);
+    border-radius: 50%;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+.record-btn:hover {
+    background-color: var(--accent-red-hover);
+    transform: scale(0.95);
+}

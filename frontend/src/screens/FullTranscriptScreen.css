@@ -1,0 +1,117 @@
+.full-transcript-screen {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 100;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--white);
+    padding-top: 80px;
+}
+
+.transcript-content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px 20px 110px 20px;
+    flex: 1;
+    overflow: hidden;
+}
+
+.mini-player {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background-color: var(--card-bg);
+    padding: 15px 20px;
+    border-radius: var(--border-radius-lg);
+    border: var(--border-width) solid var(--border-color);
+}
+
+.mini-play-btn {
+    background-color: var(--accent-blue);
+    color: var(--white);
+    border: none;
+    width: 64px;
+    height: 40px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: background-color 0.2s;
+}
+
+.mini-play-btn:hover {
+    background-color: var(--accent-blue-hover);
+}
+
+.mini-seeker-container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.mini-seeker-track {
+    position: relative;
+    height: 6px;
+    background-color: var(--mobile-bg);
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+.mini-seeker-progress {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    background-color: var(--accent-blue);
+    border-radius: 3px;
+    pointer-events: none;
+}
+
+.mini-seeker-handle {
+    position: absolute;
+    top: 50%;
+    width: 14px;
+    height: 14px;
+    background-color: var(--accent-blue);
+    border: 2px solid var(--white);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+.mini-time-info {
+    display: flex;
+    justify-content: space-between;
+    font-size: var(--font-size-xs);
+    color: var(--text-secondary);
+    font-weight: 600;
+}
+
+.scrollable-text-box {
+    flex: 1;
+    background-color: var(--card-bg);
+    border-radius: var(--border-radius-lg);
+    border: var(--border-width) solid var(--border-color);
+    padding: 24px;
+    overflow-y: auto;
+    font-size: var(--font-size-h2);
+    font-weight: 600;
+    color: var(--text-primary);
+    line-height: 1.6;
+}
+
+.scrollable-text-box::-webkit-scrollbar {
+    width: 6px;
+}
+
+.scrollable-text-box::-webkit-scrollbar-thumb {
+    background-color: var(--accent-blue);
+    border-radius: 3px;
+}

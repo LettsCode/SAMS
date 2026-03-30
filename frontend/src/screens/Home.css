@@ -1,0 +1,173 @@
+.home-screen {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.search-container {
+    padding: 0 5px;
+}
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    background-color: var(--card-bg);
+    border: var(--border-width) solid var(--border-color);
+    border-radius: 20px;
+    padding: 8px 16px;
+    gap: 8px;
+}
+
+.search-bar input {
+    border: none;
+    background: transparent;
+    width: 100%;
+    font-size: var(--font-size-base);
+    color: var(--text-primary);
+    outline: none;
+}
+
+.search-icon {
+    color: var(--text-secondary);
+    display: flex;
+}
+
+.project-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.new-project-btn {
+    background-color: #A0A0A0;
+    /* prominent grey per wireframe */
+    color: var(--white);
+    padding: 18px;
+    border: var(--border-width) solid var(--border-color);
+    border-radius: var(--border-radius-md);
+    font-size: var(--font-size-h2);
+    font-weight: 600;
+    transition: opacity 0.2s;
+}
+
+.new-project-btn:hover {
+    opacity: 0.9;
+}
+
+.project-card {
+    position: relative;
+    background-color: var(--card-bg);
+    padding: 24px;
+    border: var(--border-width) solid var(--border-color);
+    border-radius: var(--border-radius-md);
+    color: var(--text-primary);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+    cursor: pointer;
+    transition: transform 0.1s, border-color 0.2s;
+}
+
+.delete-project-btn {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    color: var(--text-secondary);
+    transition: all 0.2s;
+    z-index: 2;
+}
+
+.delete-project-btn:hover {
+    background-color: rgba(30, 58, 138, 0.1);
+    color: var(--accent-blue);
+}
+
+.project-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    text-align: left;
+}
+
+.project-name {
+    font-size: var(--font-size-h2);
+    font-weight: 700;
+}
+
+.recording-count {
+    font-size: var(--font-size-base);
+    color: var(--text-secondary);
+    font-weight: 500;
+}
+
+.project-card:active {
+    transform: scale(0.98);
+}
+
+.project-card:hover {
+    border-color: var(--text-primary);
+}
+
+/* Confirmation Modal */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+    padding: 20px;
+}
+
+.confirmation-modal {
+    background-color: var(--card-bg);
+    padding: 24px;
+    border-radius: var(--border-radius-lg);
+    width: 100%;
+    max-width: 320px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.confirmation-modal h3 {
+    margin-top: 0;
+    margin-bottom: 12px;
+    font-size: var(--font-size-h2);
+}
+
+.confirmation-modal p {
+    color: var(--text-secondary);
+    margin-bottom: 24px;
+    line-height: 1.5;
+}
+
+.modal-actions {
+    display: flex;
+    gap: 12px;
+}
+
+.modal-actions button {
+    flex: 1;
+    padding: 12px;
+    border-radius: var(--border-radius-md);
+    font-weight: 600;
+}
+
+.cancel-btn {
+    background-color: transparent;
+    border: 1px solid var(--border-color);
+    color: var(--text-primary);
+}
+
+.delete-confirm-btn {
+    background-color: var(--accent-blue);
+    color: white;
+}

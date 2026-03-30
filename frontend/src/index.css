@@ -1,0 +1,98 @@
+:root {
+  --font-family: 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+
+  /* Colors - Light Mode (Default) */
+  --bg-color: #1a1a1a;
+  --mobile-bg: #ffffff;
+  --card-bg: #e0e0e0;
+  --text-primary: #121212;
+  --text-secondary: #555555;
+  --accent-red: #ea4c4c;
+  --accent-red-hover: #d33c3c;
+  --accent-blue: #475569;
+  --accent-blue-hover: #334155;
+  --white: #ffffff;
+
+  /* Font Sizes - Standard (Default) */
+  --font-size-h1: 22px;
+  --font-size-h2: 18px;
+  --font-size-h3: 16px;
+  --font-size-base: 14px;
+  --font-size-small: 12px;
+  --font-size-xs: 10px;
+
+  /* Line Thickness - Flat (No longer a setting) */
+  --border-width: 1.5px;
+  --border-color: rgba(0, 0, 0, 0.1);
+
+  --border-radius-sm: 8px;
+  --border-radius-md: 16px;
+  --border-radius-lg: 24px;
+}
+
+/* Dark Mode (Blue Tint) */
+[data-theme='dark'] {
+  --mobile-bg: #0a0b14;
+  --card-bg: #161826;
+  --border-color: rgba(255, 255, 255, 0.1);
+  --text-primary: #e1e4f0;
+  --text-secondary: #9ba3c0;
+}
+
+/* Font Size Overrides */
+[data-font-size='medium'] {
+  --font-size-h1: 24px;
+  --font-size-h2: 20px;
+  --font-size-h3: 18px;
+  --font-size-base: 16px;
+  --font-size-small: 14px;
+  --font-size-xs: 12px;
+}
+
+[data-font-size='large'] {
+  --font-size-h1: 28px;
+  --font-size-h2: 26px;
+  --font-size-h3: 22px;
+  --font-size-base: 20px;
+  --font-size-small: 16px;
+  --font-size-xs: 14px;
+}
+
+
+
+html,
+body,
+#root {
+  font-family: var(--font-family) !important;
+  margin: 0;
+  display: flex;
+  place-items: center;
+  justify-content: center;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: var(--white);
+  font-size: var(--font-size-base);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow: hidden;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: inherit !important;
+}
+
+text {
+  font-family: inherit !important;
+}
+
+button,
+input,
+textarea,
+select {
+  border: none;
+  background: none;
+  font-family: inherit;
+  cursor: pointer;
+}

@@ -1,0 +1,46 @@
+.mobile-container {
+  width: 390px;
+  height: 800px;
+  /* Standard iPhone size approximation */
+  background-color: var(--mobile-bg);
+  border-radius: 40px;
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  /* Scaling to fit laptop screens */
+  transform: scale(0.9);
+  transform-origin: center center;
+  margin-top: -25px;
+}
+
+/* Phone bezel */
+.mobile-container::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  border-radius: 40px;
+  border: 12px solid #000;
+  pointer-events: none;
+  z-index: 1000;
+}
+
+
+
+/* Internal scrollable area */
+.app-content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 100px 20px 100px 20px;
+  /* Top padding for header, bottom padding for nav */
+  /* Hide scrollbar for cleaner look */
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.app-content::-webkit-scrollbar {
+  display: none;
+}

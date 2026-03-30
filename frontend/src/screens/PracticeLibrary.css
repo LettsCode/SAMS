@@ -1,0 +1,235 @@
+.practice-library-screen {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    height: 100%;
+}
+
+.library-header {
+    padding: 0 4px;
+}
+
+.project-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.project-title h2 {
+    margin: 0;
+    font-size: var(--font-size-h2);
+    font-weight: 800;
+    color: var(--text-primary);
+}
+
+.project-title .edit-icon {
+    opacity: 0.3;
+}
+
+.project-name-edit input {
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid var(--accent-blue);
+    color: var(--text-primary);
+    font-size: var(--font-size-h2);
+    font-weight: 800;
+    outline: none;
+    width: 200px;
+}
+
+.library-subtitle-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 8px;
+}
+
+.practice-count {
+    margin: 0;
+    font-size: var(--font-size-base);
+    color: var(--text-secondary);
+}
+
+.record-another-mini-btn {
+    background-color: var(--accent-blue);
+    color: var(--white);
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: var(--font-size-small);
+    font-weight: 700;
+    cursor: pointer;
+    border: none;
+    transition: background-color 0.2s;
+}
+
+.record-another-mini-btn:hover {
+    background-color: var(--accent-blue-hover);
+}
+
+.recording-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.recording-item-card {
+    background-color: var(--card-bg);
+    border: var(--border-width) solid var(--border-color);
+    border-radius: var(--border-radius-md);
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+    transition: transform 0.1s, border-color 0.2s;
+}
+
+.recording-item-card:active {
+    transform: scale(0.98);
+}
+
+.record-another-mini-btn:active {
+    transform: scale(0.95);
+}
+
+.view-project-progress-btn {
+    width: 100%;
+    background-color: var(--accent-blue);
+    color: var(--white);
+    border: none;
+    padding: 16px 12px;
+    border-radius: var(--border-radius-lg);
+    font-size: var(--font-size-base);
+    font-weight: 700;
+    cursor: pointer;
+    text-transform: lowercase;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    min-height: 70px;
+    text-align: center;
+    margin-bottom: 0px;
+}
+
+.view-project-progress-btn:hover {
+    background-color: var(--accent-blue-hover);
+}
+
+.view-project-progress-btn:active {
+    transform: scale(0.98);
+}
+
+.rec-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    flex: 1;
+}
+
+.rec-name-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.rec-name {
+    font-size: var(--font-size-base);
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.rec-edit-btn {
+    opacity: 0.3;
+    padding: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: opacity 0.2s;
+}
+
+.rec-edit-btn:hover {
+    opacity: 0.8;
+    color: var(--accent-blue);
+}
+
+.rec-date {
+    font-size: var(--font-size-small);
+    color: var(--text-secondary);
+}
+
+.rec-name-edit input {
+    background-color: var(--mobile-bg);
+    border: 1px solid var(--accent-blue);
+    border-radius: 4px;
+    padding: 4px 8px;
+    font-size: var(--font-size-base);
+    font-weight: 700;
+    color: var(--text-primary);
+    outline: none;
+    width: 150px;
+}
+
+.rec-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.rec-delete-btn {
+    background: transparent;
+    border: none;
+    color: var(--text-secondary);
+    cursor: pointer;
+    padding: 6px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+    opacity: 0.6;
+}
+
+.rec-delete-btn:hover {
+    background-color: rgba(239, 68, 68, 0.1);
+    color: #ef4444;
+    opacity: 1;
+}
+
+.rec-chevron {
+    color: var(--text-secondary);
+    opacity: 0.5;
+}
+
+.project-insights-chart {
+    background-color: var(--card-bg);
+    border-radius: var(--border-radius-lg);
+    border: var(--border-width) solid var(--border-color);
+    padding: 20px 20px 0px 20px;
+    margin-top: -10px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.project-insights-chart h3 {
+    margin: 0;
+    font-size: var(--font-size-h3);
+    font-weight: 700;
+    color: var(--text-primary);
+    text-align: center;
+}
+
+.chart-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.scatter-chart {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+}
